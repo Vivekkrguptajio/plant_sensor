@@ -1,0 +1,35 @@
+{
+  "simulated_hours": 24,
+  "tags": 12,
+  "assets": 3,
+  "raw_values": 1036800,
+  "after_exception": 591685,
+  "archived_values": 21081,
+  "storage_reduction_pct": 97.97,
+  "compression_ratio": 49.2,
+  "max_error_in_compdev_units": 1.97,
+  "event_frames": [
+    {
+      "name": "High vibration P-102",
+      "start": "2026-01-01T03:12:36Z",
+      "end": "2026-01-01T03:15:24Z",
+      "duration_s": 168,
+      "peak_value": 8.33
+    },
+    {
+      "name": "High vibration P-102",
+      "start": "2026-01-01T11:30:30Z",
+      "end": "2026-01-01T11:38:31Z",
+      "duration_s": 481,
+      "peak_value": 9.33
+    },
+    {
+      "name": "Pump trip P-103",
+      "start": "2026-01-01T14:00:00Z",
+      "end": "2026-01-01T14:19:59Z",
+      "duration_s": 1199,
+      "peak_value": 0.0
+    }
+  ],
+  "processing_seconds": 0.8
+}
